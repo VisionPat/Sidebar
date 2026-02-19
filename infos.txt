@@ -1,0 +1,5 @@
+Patrik Roth, 2026-02-19
+o=offen, x=erledigt
+
+taskkill /F /IM pythonw.exe
+-> sidebar.pyw beenden
